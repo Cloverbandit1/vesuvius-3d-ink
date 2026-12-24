@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+repos/villa/
+checkpoints/
+data/models/
+data/train9um/
+outputs/
+logs/
+weights/inference/

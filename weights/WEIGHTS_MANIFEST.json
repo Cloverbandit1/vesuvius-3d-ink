@@ -1,0 +1,44 @@
+{
+  "generated_at_et": "2026-12-24T13:15:00-05:00",
+  "status": "NOT YET RELEASED - weights will be added as a GitHub release once exported",
+  "note": "Full training checkpoints (~314 MB each) are not included in this repository because they exceed GitHub's 100 MiB file limit and contain extra weight copies. Before release, inference-only state_dicts (~104 MB each) will be exported with src/export_inference_weights.py and their SHA-256 verified. The SHA-256 values below are of the full training checkpoints.",
+  "ensemble_checkpoints": [
+    {
+      "path": "checkpoints/run13_best.pt",
+      "name": "run13_best.pt",
+      "bytes": 313766589,
+      "last_write": "2026-12-22T04:44:29.0344967-05:00",
+      "sha256": "4bc03977488e503b55a129d50d1b1858de111ff6d8a991e4f4caf5dc5de17f7d"
+    },
+    {
+      "path": "checkpoints/run17_best.pt",
+      "name": "run17_best.pt",
+      "bytes": 316774861,
+      "last_write": "2026-12-23T05:44:13.7025281-05:00",
+      "sha256": "e95e423aee4e81d13a705183e6e250e542947dae5f58c053c35923ad158d96e2"
+    },
+    {
+      "path": "checkpoints/run19_best.pt",
+      "name": "run19_best.pt",
+      "bytes": 313766653,
+      "last_write": "2026-12-24T01:38:00.0846686-05:00",
+      "sha256": "ca03a747ab303047e5f49fca845a4fb02bf9de1272139e96c7e8e0b59484626e"
+    }
+  ],
+  "base_pretrained_weights": [
+    {
+      "path": "data/models/stos-25.57m-linear-fs4.pt",
+      "name": "stos-25.57m-linear-fs4.pt",
+      "bytes": 102396684,
+      "last_write": "2026-12-19T08:41:13.0000000-05:00",
+      "sha256": "6f6e11ce85b8f0fa744e4d1630354747669bd83b2e9136248b095184558f94ba"
+    },
+    {
+      "path": "data/models/dinovol_v2_ps8_paris4_step352500_teacher_backbone.pt",
+      "name": "dinovol_v2_ps8_paris4_step352500_teacher_backbone.pt",
+      "bytes": 863606099,
+      "last_write": "2026-12-20T21:38:54.5915271-05:00",
+      "sha256": "e041ca870dd2570f8a44d1dd26db1197b3f74121f62023bc774fbc9d40e51a59"
+    }
+  ]
+}

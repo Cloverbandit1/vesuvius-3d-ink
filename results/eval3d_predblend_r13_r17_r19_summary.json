@@ -1,0 +1,830 @@
+{
+ "method": "prediction-level average: mean of per-voxel probabilities across checkpoints (ink and surface heads)",
+ "checkpoints": [
+  "checkpoints\\run13_best.pt",
+  "checkpoints\\run17_best.pt",
+  "checkpoints\\run19_best.pt"
+ ],
+ "checkpoint_steps": [
+  3000,
+  3000,
+  4000
+ ],
+ "val_cubes": 528,
+ "val_cubes_before_dedupe": 607,
+ "reserved_audit": {
+  "rows": 528,
+  "violations": 0,
+  "gp_scrolls_checked": [
+   "PHerc0125",
+   "PHerc0191",
+   "PHerc0211",
+   "PHerc0257",
+   "PHerc0268",
+   "PHerc0358",
+   "PHerc0800",
+   "PHerc0813",
+   "PHerc0826",
+   "PHerc1203",
+   "PHerc1218",
+   "PHerc1447",
+   "PHerc1545"
+  ]
+ },
+ "per_scroll_cube_counts": {
+  "PHerc0139": 112,
+  "PHerc1667": 416
+ },
+ "members": {
+  "run13_best": {
+   "plain": {
+    "tta": 1,
+    "groups": {
+     "all": {
+      "ink": {
+       "sup_voxels": 146617,
+       "pos_voxels": 38636,
+       "base_rate": 0.2635,
+       "auroc": 0.6496,
+       "ap": 0.4113,
+       "best_dice": 0.4516,
+       "best_dice_threshold": 0.2854
+      },
+      "surface_auroc": 0.6377,
+      "surface": {
+       "sup_voxels": 1052962903,
+       "pos_voxels": 146617,
+       "base_rate": 0.0001,
+       "auroc": 0.6377,
+       "ap": 0.0002,
+       "best_dice": 0.0005,
+       "best_dice_threshold": 0.02427
+      },
+      "ink_auroc_within_cube_mean": 0.6226,
+      "within_cube_count": 274
+     },
+     "PHerc0139": {
+      "ink": {
+       "sup_voxels": 34400,
+       "pos_voxels": 10758,
+       "base_rate": 0.3127,
+       "auroc": 0.6129,
+       "ap": 0.4459,
+       "best_dice": 0.4962,
+       "best_dice_threshold": 0.2126
+      },
+      "surface_auroc": 0.6222,
+      "surface": {
+       "sup_voxels": 224583393,
+       "pos_voxels": 34400,
+       "base_rate": 0.0002,
+       "auroc": 0.6222,
+       "ap": 0.0002,
+       "best_dice": 0.0004,
+       "best_dice_threshold": 0.0009933
+      },
+      "ink_auroc_within_cube_mean": 0.617,
+      "within_cube_count": 67
+     },
+     "PHerc1667": {
+      "ink": {
+       "sup_voxels": 112217,
+       "pos_voxels": 27878,
+       "base_rate": 0.2484,
+       "auroc": 0.6522,
+       "ap": 0.3967,
+       "best_dice": 0.4381,
+       "best_dice_threshold": 0.304
+      },
+      "surface_auroc": 0.6421,
+      "surface": {
+       "sup_voxels": 828379510,
+       "pos_voxels": 112217,
+       "base_rate": 0.0001,
+       "auroc": 0.6421,
+       "ap": 0.0002,
+       "best_dice": 0.0006,
+       "best_dice_threshold": 0.02427
+      },
+      "ink_auroc_within_cube_mean": 0.6244,
+      "within_cube_count": 207
+     }
+    }
+   },
+   "tta4": {
+    "tta": 4,
+    "groups": {
+     "all": {
+      "ink": {
+       "sup_voxels": 146617,
+       "pos_voxels": 38636,
+       "base_rate": 0.2635,
+       "auroc": 0.6609,
+       "ap": 0.4204,
+       "best_dice": 0.4608,
+       "best_dice_threshold": 0.2905
+      },
+      "surface_auroc": 0.6391,
+      "surface": {
+       "sup_voxels": 1052962903,
+       "pos_voxels": 146617,
+       "base_rate": 0.0001,
+       "auroc": 0.6391,
+       "ap": 0.0002,
+       "best_dice": 0.0005,
+       "best_dice_threshold": 0.01849
+      },
+      "ink_auroc_within_cube_mean": 0.6277,
+      "within_cube_count": 274
+     },
+     "PHerc0139": {
+      "ink": {
+       "sup_voxels": 34400,
+       "pos_voxels": 10758,
+       "base_rate": 0.3127,
+       "auroc": 0.6249,
+       "ap": 0.4514,
+       "best_dice": 0.4986,
+       "best_dice_threshold": 0.2271
+      },
+      "surface_auroc": 0.6231,
+      "surface": {
+       "sup_voxels": 224583393,
+       "pos_voxels": 34400,
+       "base_rate": 0.0002,
+       "auroc": 0.6231,
+       "ap": 0.0002,
+       "best_dice": 0.0004,
+       "best_dice_threshold": 0.0002497
+      },
+      "ink_auroc_within_cube_mean": 0.6257,
+      "within_cube_count": 67
+     },
+     "PHerc1667": {
+      "ink": {
+       "sup_voxels": 112217,
+       "pos_voxels": 27878,
+       "base_rate": 0.2484,
+       "auroc": 0.6628,
+       "ap": 0.4075,
+       "best_dice": 0.446,
+       "best_dice_threshold": 0.2937
+      },
+      "surface_auroc": 0.6435,
+      "surface": {
+       "sup_voxels": 828379510,
+       "pos_voxels": 112217,
+       "base_rate": 0.0001,
+       "auroc": 0.6435,
+       "ap": 0.0002,
+       "best_dice": 0.0006,
+       "best_dice_threshold": 0.01849
+      },
+      "ink_auroc_within_cube_mean": 0.6283,
+      "within_cube_count": 207
+     }
+    }
+   }
+  },
+  "run17_best": {
+   "plain": {
+    "tta": 1,
+    "groups": {
+     "all": {
+      "ink": {
+       "sup_voxels": 146617,
+       "pos_voxels": 38636,
+       "base_rate": 0.2635,
+       "auroc": 0.6457,
+       "ap": 0.4109,
+       "best_dice": 0.4475,
+       "best_dice_threshold": 0.2588
+      },
+      "surface_auroc": 0.6367,
+      "surface": {
+       "sup_voxels": 1052962903,
+       "pos_voxels": 146617,
+       "base_rate": 0.0001,
+       "auroc": 0.6367,
+       "ap": 0.0002,
+       "best_dice": 0.0006,
+       "best_dice_threshold": 0.02116
+      },
+      "ink_auroc_within_cube_mean": 0.6295,
+      "within_cube_count": 274
+     },
+     "PHerc0139": {
+      "ink": {
+       "sup_voxels": 34400,
+       "pos_voxels": 10758,
+       "base_rate": 0.3127,
+       "auroc": 0.6149,
+       "ap": 0.4315,
+       "best_dice": 0.4894,
+       "best_dice_threshold": 0.1938
+      },
+      "surface_auroc": 0.6123,
+      "surface": {
+       "sup_voxels": 224583393,
+       "pos_voxels": 34400,
+       "base_rate": 0.0002,
+       "auroc": 0.6123,
+       "ap": 0.0002,
+       "best_dice": 0.0004,
+       "best_dice_threshold": 0.001421
+      },
+      "ink_auroc_within_cube_mean": 0.6302,
+      "within_cube_count": 67
+     },
+     "PHerc1667": {
+      "ink": {
+       "sup_voxels": 112217,
+       "pos_voxels": 27878,
+       "base_rate": 0.2484,
+       "auroc": 0.651,
+       "ap": 0.4023,
+       "best_dice": 0.4364,
+       "best_dice_threshold": 0.303
+      },
+      "surface_auroc": 0.6435,
+      "surface": {
+       "sup_voxels": 828379510,
+       "pos_voxels": 112217,
+       "base_rate": 0.0001,
+       "auroc": 0.6435,
+       "ap": 0.0002,
+       "best_dice": 0.0008,
+       "best_dice_threshold": 0.02777
+      },
+      "ink_auroc_within_cube_mean": 0.6293,
+      "within_cube_count": 207
+     }
+    }
+   },
+   "tta4": {
+    "tta": 4,
+    "groups": {
+     "all": {
+      "ink": {
+       "sup_voxels": 146617,
+       "pos_voxels": 38636,
+       "base_rate": 0.2635,
+       "auroc": 0.6591,
+       "ap": 0.4268,
+       "best_dice": 0.4556,
+       "best_dice_threshold": 0.2671
+      },
+      "surface_auroc": 0.6398,
+      "surface": {
+       "sup_voxels": 1052962903,
+       "pos_voxels": 146617,
+       "base_rate": 0.0001,
+       "auroc": 0.6398,
+       "ap": 0.0002,
+       "best_dice": 0.0007,
+       "best_dice_threshold": 0.02193
+      },
+      "ink_auroc_within_cube_mean": 0.6369,
+      "within_cube_count": 274
+     },
+     "PHerc0139": {
+      "ink": {
+       "sup_voxels": 34400,
+       "pos_voxels": 10758,
+       "base_rate": 0.3127,
+       "auroc": 0.6224,
+       "ap": 0.4527,
+       "best_dice": 0.4921,
+       "best_dice_threshold": 0.1941
+      },
+      "surface_auroc": 0.6133,
+      "surface": {
+       "sup_voxels": 224583393,
+       "pos_voxels": 34400,
+       "base_rate": 0.0002,
+       "auroc": 0.6133,
+       "ap": 0.0002,
+       "best_dice": 0.0005,
+       "best_dice_threshold": 0.0006854
+      },
+      "ink_auroc_within_cube_mean": 0.6315,
+      "within_cube_count": 67
+     },
+     "PHerc1667": {
+      "ink": {
+       "sup_voxels": 112217,
+       "pos_voxels": 27878,
+       "base_rate": 0.2484,
+       "auroc": 0.6662,
+       "ap": 0.4167,
+       "best_dice": 0.4494,
+       "best_dice_threshold": 0.2991
+      },
+      "surface_auroc": 0.647,
+      "surface": {
+       "sup_voxels": 828379510,
+       "pos_voxels": 112217,
+       "base_rate": 0.0001,
+       "auroc": 0.647,
+       "ap": 0.0002,
+       "best_dice": 0.0008,
+       "best_dice_threshold": 0.02193
+      },
+      "ink_auroc_within_cube_mean": 0.6387,
+      "within_cube_count": 207
+     }
+    }
+   }
+  },
+  "run19_best": {
+   "plain": {
+    "tta": 1,
+    "groups": {
+     "all": {
+      "ink": {
+       "sup_voxels": 146617,
+       "pos_voxels": 38636,
+       "base_rate": 0.2635,
+       "auroc": 0.6442,
+       "ap": 0.408,
+       "best_dice": 0.4477,
+       "best_dice_threshold": 0.1824
+      },
+      "surface_auroc": 0.6363,
+      "surface": {
+       "sup_voxels": 1052962903,
+       "pos_voxels": 146617,
+       "base_rate": 0.0001,
+       "auroc": 0.6363,
+       "ap": 0.0002,
+       "best_dice": 0.0004,
+       "best_dice_threshold": 0.0001054
+      },
+      "ink_auroc_within_cube_mean": 0.6249,
+      "within_cube_count": 274
+     },
+     "PHerc0139": {
+      "ink": {
+       "sup_voxels": 34400,
+       "pos_voxels": 10758,
+       "base_rate": 0.3127,
+       "auroc": 0.63,
+       "ap": 0.4423,
+       "best_dice": 0.5021,
+       "best_dice_threshold": 0.261
+      },
+      "surface_auroc": 0.6132,
+      "surface": {
+       "sup_voxels": 224583393,
+       "pos_voxels": 34400,
+       "base_rate": 0.0002,
+       "auroc": 0.6132,
+       "ap": 0.0002,
+       "best_dice": 0.0004,
+       "best_dice_threshold": 0.0001371
+      },
+      "ink_auroc_within_cube_mean": 0.6337,
+      "within_cube_count": 67
+     },
+     "PHerc1667": {
+      "ink": {
+       "sup_voxels": 112217,
+       "pos_voxels": 27878,
+       "base_rate": 0.2484,
+       "auroc": 0.6408,
+       "ap": 0.395,
+       "best_dice": 0.4292,
+       "best_dice_threshold": 0.1614
+      },
+      "surface_auroc": 0.6426,
+      "surface": {
+       "sup_voxels": 828379510,
+       "pos_voxels": 112217,
+       "base_rate": 0.0001,
+       "auroc": 0.6426,
+       "ap": 0.0002,
+       "best_dice": 0.0004,
+       "best_dice_threshold": 0.0002389
+      },
+      "ink_auroc_within_cube_mean": 0.6221,
+      "within_cube_count": 207
+     }
+    }
+   },
+   "tta4": {
+    "tta": 4,
+    "groups": {
+     "all": {
+      "ink": {
+       "sup_voxels": 146617,
+       "pos_voxels": 38636,
+       "base_rate": 0.2635,
+       "auroc": 0.6477,
+       "ap": 0.4023,
+       "best_dice": 0.451,
+       "best_dice_threshold": 0.199
+      },
+      "surface_auroc": 0.6375,
+      "surface": {
+       "sup_voxels": 1052962903,
+       "pos_voxels": 146617,
+       "base_rate": 0.0001,
+       "auroc": 0.6375,
+       "ap": 0.0002,
+       "best_dice": 0.0004,
+       "best_dice_threshold": 0.0001818
+      },
+      "ink_auroc_within_cube_mean": 0.6307,
+      "within_cube_count": 274
+     },
+     "PHerc0139": {
+      "ink": {
+       "sup_voxels": 34400,
+       "pos_voxels": 10758,
+       "base_rate": 0.3127,
+       "auroc": 0.6272,
+       "ap": 0.4414,
+       "best_dice": 0.4975,
+       "best_dice_threshold": 0.3091
+      },
+      "surface_auroc": 0.6269,
+      "surface": {
+       "sup_voxels": 224583393,
+       "pos_voxels": 34400,
+       "base_rate": 0.0002,
+       "auroc": 0.6269,
+       "ap": 0.0002,
+       "best_dice": 0.0005,
+       "best_dice_threshold": 0.00844
+      },
+      "ink_auroc_within_cube_mean": 0.637,
+      "within_cube_count": 67
+     },
+     "PHerc1667": {
+      "ink": {
+       "sup_voxels": 112217,
+       "pos_voxels": 27878,
+       "base_rate": 0.2484,
+       "auroc": 0.6482,
+       "ap": 0.3893,
+       "best_dice": 0.4337,
+       "best_dice_threshold": 0.1675
+      },
+      "surface_auroc": 0.6406,
+      "surface": {
+       "sup_voxels": 828379510,
+       "pos_voxels": 112217,
+       "base_rate": 0.0001,
+       "auroc": 0.6406,
+       "ap": 0.0002,
+       "best_dice": 0.0004,
+       "best_dice_threshold": 2.926e-05
+      },
+      "ink_auroc_within_cube_mean": 0.6287,
+      "within_cube_count": 207
+     }
+    }
+   }
+  },
+  "blend": {
+   "plain": {
+    "tta": 1,
+    "groups": {
+     "all": {
+      "ink": {
+       "sup_voxels": 146617,
+       "pos_voxels": 38636,
+       "base_rate": 0.2635,
+       "auroc": 0.6607,
+       "ap": 0.4229,
+       "best_dice": 0.4589,
+       "best_dice_threshold": 0.2832
+      },
+      "surface_auroc": 0.6407,
+      "surface": {
+       "sup_voxels": 1052962903,
+       "pos_voxels": 146617,
+       "base_rate": 0.0001,
+       "auroc": 0.6407,
+       "ap": 0.0002,
+       "best_dice": 0.0005,
+       "best_dice_threshold": 0.0157
+      },
+      "ink_auroc_within_cube_mean": 0.6319,
+      "within_cube_count": 274
+     },
+     "PHerc0139": {
+      "ink": {
+       "sup_voxels": 34400,
+       "pos_voxels": 10758,
+       "base_rate": 0.3127,
+       "auroc": 0.6286,
+       "ap": 0.449,
+       "best_dice": 0.5001,
+       "best_dice_threshold": 0.2439
+      },
+      "surface_auroc": 0.6194,
+      "surface": {
+       "sup_voxels": 224583393,
+       "pos_voxels": 34400,
+       "base_rate": 0.0002,
+       "auroc": 0.6194,
+       "ap": 0.0002,
+       "best_dice": 0.0004,
+       "best_dice_threshold": 0.001486
+      },
+      "ink_auroc_within_cube_mean": 0.6351,
+      "within_cube_count": 67
+     },
+     "PHerc1667": {
+      "ink": {
+       "sup_voxels": 112217,
+       "pos_voxels": 27878,
+       "base_rate": 0.2484,
+       "auroc": 0.662,
+       "ap": 0.4115,
+       "best_dice": 0.4423,
+       "best_dice_threshold": 0.2781
+      },
+      "surface_auroc": 0.6467,
+      "surface": {
+       "sup_voxels": 828379510,
+       "pos_voxels": 112217,
+       "base_rate": 0.0001,
+       "auroc": 0.6467,
+       "ap": 0.0002,
+       "best_dice": 0.0006,
+       "best_dice_threshold": 0.01569
+      },
+      "ink_auroc_within_cube_mean": 0.6309,
+      "within_cube_count": 207
+     }
+    }
+   },
+   "tta4": {
+    "tta": 4,
+    "groups": {
+     "all": {
+      "ink": {
+       "sup_voxels": 146617,
+       "pos_voxels": 38636,
+       "base_rate": 0.2635,
+       "auroc": 0.6665,
+       "ap": 0.4281,
+       "best_dice": 0.4651,
+       "best_dice_threshold": 0.2744
+      },
+      "surface_auroc": 0.6423,
+      "surface": {
+       "sup_voxels": 1052962903,
+       "pos_voxels": 146617,
+       "base_rate": 0.0001,
+       "auroc": 0.6423,
+       "ap": 0.0002,
+       "best_dice": 0.0006,
+       "best_dice_threshold": 0.01629
+      },
+      "ink_auroc_within_cube_mean": 0.6384,
+      "within_cube_count": 274
+     },
+     "PHerc0139": {
+      "ink": {
+       "sup_voxels": 34400,
+       "pos_voxels": 10758,
+       "base_rate": 0.3127,
+       "auroc": 0.6321,
+       "ap": 0.4592,
+       "best_dice": 0.5022,
+       "best_dice_threshold": 0.25
+      },
+      "surface_auroc": 0.6232,
+      "surface": {
+       "sup_voxels": 224583393,
+       "pos_voxels": 34400,
+       "base_rate": 0.0002,
+       "auroc": 0.6232,
+       "ap": 0.0002,
+       "best_dice": 0.0004,
+       "best_dice_threshold": 0.0003291
+      },
+      "ink_auroc_within_cube_mean": 0.6397,
+      "within_cube_count": 67
+     },
+     "PHerc1667": {
+      "ink": {
+       "sup_voxels": 112217,
+       "pos_voxels": 27878,
+       "base_rate": 0.2484,
+       "auroc": 0.669,
+       "ap": 0.4156,
+       "best_dice": 0.4495,
+       "best_dice_threshold": 0.27
+      },
+      "surface_auroc": 0.6475,
+      "surface": {
+       "sup_voxels": 828379510,
+       "pos_voxels": 112217,
+       "base_rate": 0.0001,
+       "auroc": 0.6475,
+       "ap": 0.0002,
+       "best_dice": 0.0006,
+       "best_dice_threshold": 0.01633
+      },
+      "ink_auroc_within_cube_mean": 0.638,
+      "within_cube_count": 207
+     }
+    }
+   }
+  }
+ },
+ "modes": {
+  "plain": {
+   "tta": 1,
+   "groups": {
+    "all": {
+     "ink": {
+      "sup_voxels": 146617,
+      "pos_voxels": 38636,
+      "base_rate": 0.2635,
+      "auroc": 0.6607,
+      "ap": 0.4229,
+      "best_dice": 0.4589,
+      "best_dice_threshold": 0.2832
+     },
+     "surface_auroc": 0.6407,
+     "surface": {
+      "sup_voxels": 1052962903,
+      "pos_voxels": 146617,
+      "base_rate": 0.0001,
+      "auroc": 0.6407,
+      "ap": 0.0002,
+      "best_dice": 0.0005,
+      "best_dice_threshold": 0.0157
+     },
+     "ink_auroc_within_cube_mean": 0.6319,
+     "within_cube_count": 274
+    },
+    "PHerc0139": {
+     "ink": {
+      "sup_voxels": 34400,
+      "pos_voxels": 10758,
+      "base_rate": 0.3127,
+      "auroc": 0.6286,
+      "ap": 0.449,
+      "best_dice": 0.5001,
+      "best_dice_threshold": 0.2439
+     },
+     "surface_auroc": 0.6194,
+     "surface": {
+      "sup_voxels": 224583393,
+      "pos_voxels": 34400,
+      "base_rate": 0.0002,
+      "auroc": 0.6194,
+      "ap": 0.0002,
+      "best_dice": 0.0004,
+      "best_dice_threshold": 0.001486
+     },
+     "ink_auroc_within_cube_mean": 0.6351,
+     "within_cube_count": 67
+    },
+    "PHerc1667": {
+     "ink": {
+      "sup_voxels": 112217,
+      "pos_voxels": 27878,
+      "base_rate": 0.2484,
+      "auroc": 0.662,
+      "ap": 0.4115,
+      "best_dice": 0.4423,
+      "best_dice_threshold": 0.2781
+     },
+     "surface_auroc": 0.6467,
+     "surface": {
+      "sup_voxels": 828379510,
+      "pos_voxels": 112217,
+      "base_rate": 0.0001,
+      "auroc": 0.6467,
+      "ap": 0.0002,
+      "best_dice": 0.0006,
+      "best_dice_threshold": 0.01569
+     },
+     "ink_auroc_within_cube_mean": 0.6309,
+     "within_cube_count": 207
+    }
+   }
+  },
+  "tta4": {
+   "tta": 4,
+   "groups": {
+    "all": {
+     "ink": {
+      "sup_voxels": 146617,
+      "pos_voxels": 38636,
+      "base_rate": 0.2635,
+      "auroc": 0.6665,
+      "ap": 0.4281,
+      "best_dice": 0.4651,
+      "best_dice_threshold": 0.2744
+     },
+     "surface_auroc": 0.6423,
+     "surface": {
+      "sup_voxels": 1052962903,
+      "pos_voxels": 146617,
+      "base_rate": 0.0001,
+      "auroc": 0.6423,
+      "ap": 0.0002,
+      "best_dice": 0.0006,
+      "best_dice_threshold": 0.01629
+     },
+     "ink_auroc_within_cube_mean": 0.6384,
+     "within_cube_count": 274
+    },
+    "PHerc0139": {
+     "ink": {
+      "sup_voxels": 34400,
+      "pos_voxels": 10758,
+      "base_rate": 0.3127,
+      "auroc": 0.6321,
+      "ap": 0.4592,
+      "best_dice": 0.5022,
+      "best_dice_threshold": 0.25
+     },
+     "surface_auroc": 0.6232,
+     "surface": {
+      "sup_voxels": 224583393,
+      "pos_voxels": 34400,
+      "base_rate": 0.0002,
+      "auroc": 0.6232,
+      "ap": 0.0002,
+      "best_dice": 0.0004,
+      "best_dice_threshold": 0.0003291
+     },
+     "ink_auroc_within_cube_mean": 0.6397,
+     "within_cube_count": 67
+    },
+    "PHerc1667": {
+     "ink": {
+      "sup_voxels": 112217,
+      "pos_voxels": 27878,
+      "base_rate": 0.2484,
+      "auroc": 0.669,
+      "ap": 0.4156,
+      "best_dice": 0.4495,
+      "best_dice_threshold": 0.27
+     },
+     "surface_auroc": 0.6475,
+     "surface": {
+      "sup_voxels": 828379510,
+      "pos_voxels": 112217,
+      "base_rate": 0.0001,
+      "auroc": 0.6475,
+      "ap": 0.0002,
+      "best_dice": 0.0006,
+      "best_dice_threshold": 0.01633
+     },
+     "ink_auroc_within_cube_mean": 0.638,
+     "within_cube_count": 207
+    }
+   }
+  }
+ },
+ "preview": {
+  "png": "outputs\\eval3d_predblend_r13_r17_r19\\preview_ink_maps.png",
+  "cubes": [
+   {
+    "scroll": "PHerc0139",
+    "cube": "PHerc0139_20260317000000_36_22_32.npz",
+    "ink_voxels_supervised": 588
+   },
+   {
+    "scroll": "PHerc0139",
+    "cube": "PHerc0139_20260317000000_39_28_32.npz",
+    "ink_voxels_supervised": 526
+   },
+   {
+    "scroll": "PHerc1667",
+    "cube": "PHerc1667_20251223230000_28_15_23.npz",
+    "ink_voxels_supervised": 474
+   },
+   {
+    "scroll": "PHerc1667",
+    "cube": "PHerc1667_20251223230000_63_10_4.npz",
+    "ink_voxels_supervised": 433
+   }
+  ],
+  "columns": [
+   "CT at surface",
+   "ink ground truth",
+   "blend pred ink plain",
+   "blend pred ink tta4"
+  ]
+ },
+ "timing": {
+  "cube_load_seconds": 127.7,
+  "inference_seconds": {
+   "plain": 580.6,
+   "tta4": 2159.8
+  },
+  "total_seconds": 3326.5,
+  "peak_gpu_mb": 1259
+ }
+}
