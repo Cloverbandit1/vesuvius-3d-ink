@@ -86,4 +86,4 @@ python src/infer_volume_ink9.py --volume <volume.zarr or URL> --voxel-um 9.362 \
 ```
 
 ## License
-No license has been chosen yet for our own code and weights. Third-party components (villa source, stos and DINOVOL base models) are MIT; see `LICENSES.md`. The license of the training data has not been recorded yet; this repository contains only cube coordinates and hashes, not derived data cubes.
+Our own code and weights are released under the MIT License; see `LICENSE`. Third-party components (villa source, stos and DINOVOL base models) are MIT; see `LICENSES.md`. The license of the training data has not been recorded yet; this repository contains only cube coordinates and hashes, not derived data cubes.

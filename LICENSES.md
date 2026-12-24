@@ -11,7 +11,7 @@ Checked Thu Dec 24, 2026, about 1:30 PM ET.
 ## What this means
 - MIT allows use, modification and redistribution, including commercially, as long as the copyright notice and permission notice are kept. A release that includes the villa source, or weights derived from stos or DINOVOL, should ship these MIT notices.
 - The 3D Ink Detection Prize accepts open licenses, and non-commercial licenses such as CC BY-NC 4.0 are allowed. The progress prize terms say a winner must open-source the method under a permissive license to accept the prize.
-- Our own code and checkpoints can be released under MIT or another open license. No license has been chosen for our own code or weights yet.
+- Our own code and weights are released under the MIT License (`LICENSE`). If pseudo-label data or checkpoints from pseudo-label training are released, check whether the prize rules require those to be CC BY-NC 4.0.
 - Note: the upstream villa source includes other subpackages besides stos and DINOVOL. Only the MIT license of the repository as a whole was checked.
 
 ## Still to record
